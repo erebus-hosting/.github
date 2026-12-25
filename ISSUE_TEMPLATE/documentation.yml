@@ -1,0 +1,61 @@
+name: Documentation
+description: Report documentation issues or suggest improvements.
+title: "[Docs]: "
+labels:
+  - documentation
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping us improve our documentation!
+        Please provide details about the issue or suggested improvement.
+
+  - type: dropdown
+    id: type
+    attributes:
+      label: Documentation Issue Type
+      description: What would you like to report?
+      options:
+        - Incorrect Information
+        - Missing Information
+        - Unclear Instructions
+        - Typographical Error
+        - Suggested Improvement
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: location
+    attributes:
+      label: Documentation Location
+      description: Where can the issue be found?
+      placeholder: Provide a URL or file path.
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Describe the documentation issue or suggested improvement.
+      placeholder: Explain what should be corrected or improved...
+    validations:
+      required: true
+
+  - type: textarea
+    id: suggested_changes
+    attributes:
+      label: Suggested Changes
+      description: How would you improve or correct the documentation?
+      placeholder: Describe your suggested changes...
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional Information
+      description: Add screenshots or any other relevant information.
+    validations:
+      required: false
