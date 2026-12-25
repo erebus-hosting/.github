@@ -10,6 +10,6 @@
 
 **Erebus Hosting** is a technology-driven hosting provider dedicated to delivering reliable infrastructure and developing innovative solutions for the digital world.
 
-## Contacts
+## Connect With Us
 - Website (coming soon)
 - Discord (coming soon)
