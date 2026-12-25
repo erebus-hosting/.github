@@ -18,6 +18,10 @@ Our mission is to build reliable, accessible, and forward-thinking hosting infra
 
 We are working towards building a hosting platform designed to provide dependable infrastructure and modern solutions for developers and businesses. Our focus is on creating a flexible environment that combines performance, reliability, and ease of management.
 
+## Development Status
+
+Erebus Hosting is currently under active development. Our platform and infrastructure are being built, with more details about our services and launch to be announced as development progresses.
+
 ## Connect With Us
 - Website (coming soon)
 - Discord (coming soon)
