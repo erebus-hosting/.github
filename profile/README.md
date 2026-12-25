@@ -3,3 +3,9 @@
     <h1>Erebus Hosting</h1>
     <p>Infrastructure for What Comes Next.</p>
 </div>
+
+<br><br>
+
+## About Us
+
+**Erebus Hosting** is a technology-driven hosting provider dedicated to delivering reliable infrastructure and developing innovative solutions for the digital world.
