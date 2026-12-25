@@ -14,6 +14,10 @@
 
 Our mission is to build reliable, accessible, and forward-thinking hosting infrastructure that empowers developers and businesses to bring their ideas to life. We aim to create a platform where performance, reliability, and innovation go hand in hand.
 
+## What We're Building
+
+We are working towards building a hosting platform designed to provide dependable infrastructure and modern solutions for developers and businesses. Our focus is on creating a flexible environment that combines performance, reliability, and ease of management.
+
 ## Connect With Us
 - Website (coming soon)
 - Discord (coming soon)
